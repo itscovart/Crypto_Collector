@@ -1,6 +1,13 @@
+# Python Config
 venv/
-.env
 __pycache__
+tests/
+
+# Files
+.env
+*.db
+*.sqlite
+*.sqilite3
 
 # macOS
 .DS_Store
