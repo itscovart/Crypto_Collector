@@ -1,4 +1,4 @@
-from .services.cripo_collector_manager import run_cripto_collector
+from .services.crypto_collector_manager import run_crypto_collector
 
 if __name__ == "__main__":
-    run_cripto_collector()
+    run_crypto_collector()
