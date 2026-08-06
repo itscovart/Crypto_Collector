@@ -1,0 +1,22 @@
+INSERT INTO market_records(
+    coin_id,
+    name,
+    symbol,
+    collected_at,
+    quote_updated_at,
+    price_usd,
+    volume_24h_usd,
+    volume_change_24h_pct,
+    percent_change_1h,
+    percent_change_24h,
+    percent_change_7d,
+    percent_change_30d,
+    market_cap_usd,
+    market_cap_dominance_pct,
+    fully_diluted_market_cap_usd,
+    circulating_supply,
+    total_supply,
+    max_supply,
+    cmc_rank
+)
+VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?);
